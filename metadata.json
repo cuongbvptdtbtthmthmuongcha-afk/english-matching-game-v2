@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix LET\u0027S PLAY! – MATCHING GAME",
+  "description": "Trò chơi lật thẻ tìm cặp từ vựng tiếng Anh tiểu học (GDPT 2018) tương tác trên máy tính và màn hình lớp học.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
